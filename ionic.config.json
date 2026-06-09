@@ -1,0 +1,7 @@
+{
+  "name": "mi-lista",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}
